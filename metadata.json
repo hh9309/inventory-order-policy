@@ -1,0 +1,6 @@
+{
+  "name": "(s, S) 库存策略与供应链控制实验室",
+  "description": "运筹学与供应链精细化 (s, S) 库存策略实验室：集成形式化建模、水箱浮球拟态动画、蒙特卡洛随机仿真、2D参数敏感性演播、六大行业案例库、Python/SimPy代码引擎与Gemini AI智能诊断对话系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
